@@ -1,0 +1,12 @@
+.closet__shirts{
+  margin-top: 10px;
+  background-color: lightgray;
+  padding: 10px;
+}
+
+.closet__shirts--item{
+  font-weight: bold;
+  color: rgb(224, 22, 163);
+  background-color: rgb(56, 19, 219);
+  border-radius: 10px;
+}

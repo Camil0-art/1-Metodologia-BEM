@@ -1,0 +1,11 @@
+.closet__books{
+  margin-top: 10px;
+  background-color: lightgray;
+  padding: 10px;
+}
+
+.closet__books--item{
+  font-weight: bold;
+  color: rgb(235, 133, 16);
+  background-color: rgb(232, 18, 150);
+}

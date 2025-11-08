@@ -1,0 +1,11 @@
+.closet__shoes{
+  margin-top: 10px;
+  background-color: lightgray;
+  padding: 10px;
+}
+
+.closet__shoes--item{
+  font-weight: bold;
+  color: rgb(180, 29, 29);
+  background-color: rgb(143, 233, 236);
+}
